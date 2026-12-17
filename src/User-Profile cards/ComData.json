@@ -1,0 +1,30 @@
+
+    [
+        {
+            "id": 1 ,
+            "image": "anything.webp",
+            "tittle": "Roman",
+            "workFor": "Claud ARCHITECT",
+            "expirience": " 11 YEARS ",
+            "email": "romanroman123@gmail.com",
+            "status": "Available"
+        },
+        {
+            "id": 2,
+            "image": "anything2.webp",
+            "tittle": " Michle J.D",
+            "workFor": " Advance UX Designer ",
+            "expirience": " 12 YEARS ",
+            "email": " michlejohndass89@gmail.com ",
+            "status": "In Meeting"
+        },
+         {
+            "id": 3,
+            "image": "anything3.webp",
+            "tittle": " John Davis ",
+            "workFor": " Full Stack Engineer ",
+            "expirience": " 9 YEARS ",
+            "email": " johndavis66@gmail.com ",
+            "status": " DEEP WORK "
+        }
+    ]
